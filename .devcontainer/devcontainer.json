@@ -29,7 +29,7 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "bash pilot.sh stage0",
+  "postCreateCommand": "bash pilot-full.sh",
   "customizations": {
     "vscode": {
       "extensions": [
