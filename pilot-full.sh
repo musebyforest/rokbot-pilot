@@ -18,7 +18,7 @@ finish() {
   note "collecting logs (exit=$code)"
   cp -f pilot.log pilot-full.log results/ 2>/dev/null
   cp -f pilot-chat-summary.json transcript-dump.json transcript-after-restart.json results/ 2>/dev/null
-  (cd rokbot-src/host && python3 deploy.py status > ../results/deploy-status.txt 2>&1) || true
+  (cd rokbot-src/host && python3 deploy.py status > /workspaces/rokbot-pilot/results/deploy-status.txt 2>&1) || true
   docker ps > results/docker-ps.txt 2>&1 || true
   docker stats --no-stream > results/docker-stats.txt 2>&1 || true
   free -h > results/free.txt 2>&1 || true
@@ -56,6 +56,7 @@ printf '%s' "$PILOT_ZAI_KEY" > /tmp/zai-key.txt; chmod 600 /tmp/zai-key.txt
 note "stage0"; bash pilot.sh stage0 || fail "stage0"
 note "stage1"; bash pilot.sh stage1 || fail "stage1"
 grep -q . ~/rokbot/.env || fail "no .env after stage1"
+note "pre-build disk check"; df -h / /workspaces | tee -a "$RESULT"; docker system df | tee -a "$RESULT" || true
 note "stage2 (build+up)"; bash pilot.sh stage2 || fail "stage2 build/up"
 
 note "verify containers"
