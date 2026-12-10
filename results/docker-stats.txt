@@ -1,0 +1,3 @@
+CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+3f36db973811   rokbot-host-1   103.28%   787.6MiB / 15.62GiB   4.92%     12.8kB / 9.43kB   145MB / 404MB    23
+7c31257af326   rokbot-box-1    26.99%    625.1MiB / 6GiB       10.17%    13.2kB / 5.97kB   1.08GB / 199MB   208

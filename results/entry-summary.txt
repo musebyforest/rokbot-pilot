@@ -1,0 +1,9 @@
+[2026-12-10T23:46:43+00:00] stage0
+[2026-12-10T23:46:49+00:00] stage1
+[2026-12-10T23:46:50+00:00] stage2 build+up
+[2026-12-10T23:52:04+00:00] stage3 setup-key
+[2026-12-10T23:52:04+00:00] entry driver
+[2026-12-10T23:52:11+00:00] FAIL: entry driver
+[2026-12-10T23:52:11+00:00] collecting (exit=1)
+web-login http 200
+<title>RokBot</title>

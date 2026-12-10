@@ -1,0 +1,624 @@
+=== entry start 2026-12-10T23:46:43+00:00 ===
+[2026-12-10T23:46:43+00:00] stage0
+[2026-12-10T23:46:43+00:00] stage0: environment check
+Linux codespaces-bee5de 6.8.0-1070-azure #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+4
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.3Gi       235Mi        58Mi        14Gi        14Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   21G  8.9G  71% /
+/dev/loop4       32G   21G  8.9G  71% /workspaces
+Docker version 29.10.1-1, build c48360f51c53d2029ab6721ad4d012f9e14df846
+Docker Compose version v2.40.3
+v22.24.0
+Python 3.12.16
+[2026-12-10T23:46:43+00:00] cloning rokbot (depth 1)
+Cloning into 'rokbot-src'...
+HEAD 137f95fdecad9fe4f1b0a2cc9cbfbdbed2e3e17a 2026-12-11 05:23:36 +0800 fix(android): fix Bots List long-press conversation delete & multi-select refresh (#284)
+[2026-12-10T23:46:49+00:00] stage0 done
+[2026-12-10T23:46:49+00:00] stage1
+[2026-12-10T23:46:49+00:00] stage1: deploy.py doctor + init
+{"ok": true, "project": "rokbot", "existingConfig": false, "hostPlatform": "linux/amd64", "memoryMounts": true, "composeVersion": "2.40.3", "desktop": "native", "existingVolumes": [], "resources": {"cpuCount": 4, "memoryBytes": 16770469888, "dockerDiskFreeBytes": 9214312448}, "hostDataVolumes": []}
+{"configCreated": true, "publicUrl": "http://127.0.0.1:18080", "webClientUrl": "http://127.0.0.1:18081/web/"}
+[2026-12-10T23:46:50+00:00] env (non-secret lines):
+ROKBOT_LISTEN_ADDRESS=127.0.0.1
+ROKBOT_PUBLIC_PORT=18080
+ROKBOT_WEB_PUBLIC_PORT=18081
+ROKBOT_BOX_MEM_LIMIT=6g
+[2026-12-10T23:46:50+00:00] stage1 done
+[2026-12-10T23:46:50+00:00] stage2 build+up
+[2026-12-10T23:46:50+00:00] stage2: build + up (long)
+public.ecr.aws/k0i0n2g5/cursorenvironments/universal@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793: Pulling from k0i0n2g5/cursorenvironments/universal
+304074f06047: Pulling fs layer
+1e44f6617234: Pulling fs layer
+cce9f65a4f45: Pulling fs layer
+af9b478e4d3f: Pulling fs layer
+2d27ab57d192: Pulling fs layer
+6eb28242bc3b: Pulling fs layer
+2a829337cfba: Pulling fs layer
+851130af767f: Pulling fs layer
+f6097f6c985f: Pulling fs layer
+a7ed097fe92f: Pulling fs layer
+7df0a7d66391: Pulling fs layer
+1a9ce052a2f8: Pulling fs layer
+7258bce35b3f: Pulling fs layer
+7308b01663ce: Pulling fs layer
+609a9ed29d4b: Pulling fs layer
+3853e6d646c9: Pulling fs layer
+c2c24188e9fe: Pulling fs layer
+44cd9164cbef: Pulling fs layer
+1241f7124614: Pulling fs layer
+2446aeeac092: Pulling fs layer
+abf0e77a7ee7: Pulling fs layer
+85ebacc1163e: Pulling fs layer
+ef9a416f7459: Pulling fs layer
+f493e045142e: Pulling fs layer
+8cbbf7345008: Pulling fs layer
+6cd9ff6a6bbd: Pulling fs layer
+7a4b93e25777: Pulling fs layer
+defdfbc0cac2: Pulling fs layer
+6c9efbce4357: Pulling fs layer
+220a3f80fb02: Pulling fs layer
+e498c5ec9f51: Pulling fs layer
+c03dad902d63: Pulling fs layer
+277375b8ad9b: Pulling fs layer
+1e0cadc38778: Pulling fs layer
+310d789d068c: Pulling fs layer
+a743729dacab: Pulling fs layer
+8c509aaba789: Pulling fs layer
+f62065b54663: Pulling fs layer
+97d3fb3cccb4: Pulling fs layer
+1a0bdbb6b893: Pulling fs layer
+144e0092edc5: Pulling fs layer
+e87e77498465: Pulling fs layer
+bbb85ebacd5c: Pulling fs layer
+e3a15c8ddb19: Pulling fs layer
+4f568118df22: Pulling fs layer
+63f19ef9aa13: Pulling fs layer
+f51668e3f424: Pulling fs layer
+f1c85b63d2e9: Pulling fs layer
+db9a6190d49a: Pulling fs layer
+abb4f56cc519: Pulling fs layer
+193844a42690: Pulling fs layer
+b12a66743812: Pulling fs layer
+9fdfc6cd9f8a: Pulling fs layer
+220a2bdd527b: Pulling fs layer
+0efc7aa54512: Pulling fs layer
+3b87679748b9: Pulling fs layer
+46cce7d734c6: Pulling fs layer
+adc115019167: Pulling fs layer
+ef9a416f7459: Download complete
+6eb28242bc3b: Download complete
+220a3f80fb02: Download complete
+bbb85ebacd5c: Download complete
+e498c5ec9f51: Download complete
+c03dad902d63: Download complete
+63f19ef9aa13: Download complete
+277375b8ad9b: Download complete
+4f568118df22: Download complete
+f1c85b63d2e9: Download complete
+1e0cadc38778: Download complete
+f51668e3f424: Download complete
+b12a66743812: Download complete
+db9a6190d49a: Download complete
+a743729dacab: Download complete
+97d3fb3cccb4: Download complete
+9fdfc6cd9f8a: Download complete
+8c509aaba789: Download complete
+310d789d068c: Download complete
+193844a42690: Download complete
+6c9efbce4357: Download complete
+1a0bdbb6b893: Download complete
+304074f06047: Download complete
+7df0a7d66391: Download complete
+7a4b93e25777: Download complete
+abb4f56cc519: Download complete
+c2c24188e9fe: Download complete
+0efc7aa54512: Download complete
+abf0e77a7ee7: Download complete
+3b87679748b9: Download complete
+af9b478e4d3f: Download complete
+609a9ed29d4b: Download complete
+8cbbf7345008: Download complete
+2d27ab57d192: Download complete
+f62065b54663: Download complete
+2a829337cfba: Download complete
+cce9f65a4f45: Download complete
+adc115019167: Download complete
+7258bce35b3f: Download complete
+851130af767f: Download complete
+44cd9164cbef: Download complete
+46cce7d734c6: Download complete
+85ebacc1163e: Download complete
+1a9ce052a2f8: Download complete
+e3a15c8ddb19: Download complete
+220a2bdd527b: Download complete
+1e44f6617234: Download complete
+f493e045142e: Download complete
+e87e77498465: Download complete
+2446aeeac092: Download complete
+defdfbc0cac2: Download complete
+f6097f6c985f: Download complete
+1241f7124614: Download complete
+144e0092edc5: Download complete
+3853e6d646c9: Download complete
+7308b01663ce: Download complete
+6cd9ff6a6bbd: Download complete
+a7ed097fe92f: Download complete
+304074f06047: Pull complete
+af9b478e4d3f: Pull complete
+6eb28242bc3b: Pull complete
+a7ed097fe92f: Pull complete
+609a9ed29d4b: Pull complete
+1a9ce052a2f8: Pull complete
+277375b8ad9b: Pull complete
+db9a6190d49a: Pull complete
+1241f7124614: Pull complete
+ef9a416f7459: Pull complete
+6cd9ff6a6bbd: Pull complete
+c03dad902d63: Pull complete
+310d789d068c: Pull complete
+6c9efbce4357: Pull complete
+f62065b54663: Pull complete
+2a829337cfba: Pull complete
+a743729dacab: Pull complete
+e3a15c8ddb19: Pull complete
+f6097f6c985f: Pull complete
+7258bce35b3f: Pull complete
+144e0092edc5: Pull complete
+63f19ef9aa13: Pull complete
+3853e6d646c9: Pull complete
+44cd9164cbef: Pull complete
+abf0e77a7ee7: Pull complete
+7a4b93e25777: Pull complete
+f493e045142e: Pull complete
+cce9f65a4f45: Pull complete
+1e44f6617234: Pull complete
+2d27ab57d192: Pull complete
+7df0a7d66391: Pull complete
+851130af767f: Pull complete
+7308b01663ce: Pull complete
+c2c24188e9fe: Pull complete
+85ebacc1163e: Pull complete
+2446aeeac092: Pull complete
+8cbbf7345008: Pull complete
+defdfbc0cac2: Pull complete
+e498c5ec9f51: Pull complete
+1e0cadc38778: Pull complete
+8c509aaba789: Pull complete
+e87e77498465: Pull complete
+4f568118df22: Pull complete
+f51668e3f424: Pull complete
+b12a66743812: Pull complete
+abb4f56cc519: Pull complete
+46cce7d734c6: Pull complete
+220a2bdd527b: Pull complete
+0efc7aa54512: Pull complete
+97d3fb3cccb4: Pull complete
+1a0bdbb6b893: Pull complete
+bbb85ebacd5c: Pull complete
+f1c85b63d2e9: Pull complete
+9fdfc6cd9f8a: Pull complete
+193844a42690: Pull complete
+adc115019167: Pull complete
+220a3f80fb02: Pull complete
+3b87679748b9: Pull complete
+Digest: sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+Status: Downloaded newer image for public.ecr.aws/k0i0n2g5/cursorenvironments/universal@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+public.ecr.aws/k0i0n2g5/cursorenvironments/universal@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.base
+#1 transferring dockerfile: 839B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22-bookworm-slim
+#2 ...
+
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22-bookworm-slim
+#2 DONE 1.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 146B done
+#4 DONE 0.0s
+
+#5 [ 1/16] FROM docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#5 resolve docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 0.0s done
+#5 sha256:71b5e3e9b03795687c571302d377aae0a55313ccb8323bcbb42a7ca27aeb070c 448B / 448B 0.1s done
+#5 sha256:6eed964225b62fcb4e68304a67925c25f0d7097b5bf171b966b7b4df3792b979 1.71MB / 1.71MB 0.2s done
+#5 sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 0B / 50.00MB 0.2s
+#5 ...
+
+#6 [internal] load build context
+#6 transferring context: 44.31MB 0.5s done
+#6 DONE 0.5s
+
+#5 [ 1/16] FROM docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#5 sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 26.46MB / 50.00MB 0.3s
+#5 sha256:113023ab6545606ccc0fcf29598f6665fa4aaa13b1aaecdb10e3fcdf9ac840d5 3.31kB / 3.31kB 0.2s done
+#5 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.05MB / 28.25MB 0.2s
+#5 sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 50.00MB / 50.00MB 0.5s
+#5 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.3s
+#5 sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 50.00MB / 50.00MB 1.7s done
+#5 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 1.6s done
+#5 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#5 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0.9s done
+#5 DONE 2.9s
+
+#5 [ 1/16] FROM docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#5 extracting sha256:113023ab6545606ccc0fcf29598f6665fa4aaa13b1aaecdb10e3fcdf9ac840d5 0.0s done
+#5 extracting sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d
+#5 extracting sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 1.1s done
+#5 DONE 4.1s
+
+#5 [ 1/16] FROM docker.io/library/node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#5 extracting sha256:6eed964225b62fcb4e68304a67925c25f0d7097b5bf171b966b7b4df3792b979 0.0s done
+#5 extracting sha256:71b5e3e9b03795687c571302d377aae0a55313ccb8323bcbb42a7ca27aeb070c 0.0s done
+#5 DONE 4.1s
+
+#7 [ 2/16] RUN apt-get update && apt-get install -y --no-install-recommends python3 ca-certificates && rm -rf /var/lib/apt/lists/*
+#7 1.352 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#7 1.381 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#7 1.391 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#7 1.454 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#7 1.531 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#7 1.573 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [391 kB]
+#7 2.315 Fetched 9429 kB in 1s (9493 kB/s)
+#7 2.315 Reading package lists...
+#7 2.813 Reading package lists...
+#7 3.288 Building dependency tree...
+#7 3.412 Reading state information...
+#7 3.516 The following additional packages will be installed:
+#7 3.517   libexpat1 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+#7 3.517   libkrb5support0 libncursesw6 libnsl2 libpython3-stdlib libpython3.11-minimal
+#7 3.517   libpython3.11-stdlib libreadline8 libsqlite3-0 libssl3 libtirpc-common
+#7 3.517   libtirpc3 media-types openssl python3-minimal python3.11 python3.11-minimal
+#7 3.517   readline-common
+#7 3.518 Suggested packages:
+#7 3.518   krb5-doc krb5-user python3-doc python3-tk python3-venv python3.11-venv
+#7 3.518   python3.11-doc binutils binfmt-support readline-doc
+#7 3.518 Recommended packages:
+#7 3.518   krb5-locales libgpm2
+#7 3.642 The following NEW packages will be installed:
+#7 3.642   ca-certificates libexpat1 libgssapi-krb5-2 libk5crypto3 libkeyutils1
+#7 3.642   libkrb5-3 libkrb5support0 libncursesw6 libnsl2 libpython3-stdlib
+#7 3.643   libpython3.11-minimal libpython3.11-stdlib libreadline8 libsqlite3-0 libssl3
+#7 3.643   libtirpc-common libtirpc3 media-types openssl python3 python3-minimal
+#7 3.643   python3.11 python3.11-minimal readline-common
+#7 3.665 0 upgraded, 24 newly installed, 0 to remove and 16 not upgraded.
+#7 3.665 Need to get 11.0 MB of archives.
+#7 3.665 After this operation, 36.3 MB of additional disk space will be used.
+#7 3.665 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#7 3.986 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 libpython3.11-minimal amd64 3.11.2-6+deb12u9 [821 kB]
+#7 3.989 Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u5 [108 kB]
+#7 3.989 Get:4 http://deb.debian.org/debian-security bookworm-security/main amd64 python3.11-minimal amd64 3.11.2-6+deb12u9 [2055 kB]
+#7 4.029 Get:5 http://deb.debian.org/debian bookworm/main amd64 python3-minimal amd64 3.11.2-1+b1 [26.3 kB]
+#7 4.030 Get:6 http://deb.debian.org/debian bookworm/main amd64 media-types all 10.0.0 [26.1 kB]
+#7 4.030 Get:7 http://deb.debian.org/debian bookworm/main amd64 libncursesw6 amd64 6.4-4 [134 kB]
+#7 4.031 Get:8 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+#7 4.031 Get:9 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+#7 4.032 Get:10 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+#7 4.032 Get:11 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+#7 4.034 Get:12 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+#7 4.035 Get:13 http://deb.debian.org/debian bookworm/main amd64 libtirpc-common all 1.3.3+ds-1 [14.0 kB]
+#7 4.036 Get:14 http://deb.debian.org/debian bookworm/main amd64 libtirpc3 amd64 1.3.3+ds-1 [85.2 kB]
+#7 4.038 Get:15 http://deb.debian.org/debian bookworm/main amd64 libnsl2 amd64 1.3.0-2 [39.5 kB]
+#7 4.039 Get:16 http://deb.debian.org/debian bookworm/main amd64 readline-common all 8.2-1.3 [69.0 kB]
+#7 4.041 Get:17 http://deb.debian.org/debian bookworm/main amd64 libreadline8 amd64 8.2-1.3 [166 kB]
+#7 4.042 Get:18 http://deb.debian.org/debian bookworm/main amd64 libsqlite3-0 amd64 3.40.1-2+deb12u2 [839 kB]
+#7 4.048 Get:19 http://deb.debian.org/debian-security bookworm-security/main amd64 libpython3.11-stdlib amd64 3.11.2-6+deb12u9 [1798 kB]
+#7 4.054 Get:20 http://deb.debian.org/debian-security bookworm-security/main amd64 python3.11 amd64 3.11.2-6+deb12u9 [575 kB]
+#7 4.056 Get:21 http://deb.debian.org/debian bookworm/main amd64 libpython3-stdlib amd64 3.11.2-1+b1 [9312 B]
+#7 4.057 Get:22 http://deb.debian.org/debian bookworm/main amd64 python3 amd64 3.11.2-1+b1 [26.3 kB]
+#7 4.058 Get:23 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+#7 4.060 Get:24 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
+#7 4.521 debconf: delaying package configuration, since apt-utils is not installed
+#7 4.549 Fetched 11.0 MB in 0s (26.8 MB/s)
+#7 4.577 Selecting previously unselected package libssl3:amd64.
+#7 4.577 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6096 files and directories currently installed.)
+#7 4.584 Preparing to unpack .../libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#7 4.590 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#7 4.736 Selecting previously unselected package libpython3.11-minimal:amd64.
+#7 4.739 Preparing to unpack .../libpython3.11-minimal_3.11.2-6+deb12u9_amd64.deb ...
+#7 4.742 Unpacking libpython3.11-minimal:amd64 (3.11.2-6+deb12u9) ...
+#7 4.844 Selecting previously unselected package libexpat1:amd64.
+#7 4.847 Preparing to unpack .../libexpat1_2.5.0-1+deb12u5_amd64.deb ...
+#7 4.850 Unpacking libexpat1:amd64 (2.5.0-1+deb12u5) ...
+#7 4.888 Selecting previously unselected package python3.11-minimal.
+#7 4.890 Preparing to unpack .../python3.11-minimal_3.11.2-6+deb12u9_amd64.deb ...
+#7 4.896 Unpacking python3.11-minimal (3.11.2-6+deb12u9) ...
+#7 5.066 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#7 5.076 Setting up libpython3.11-minimal:amd64 (3.11.2-6+deb12u9) ...
+#7 5.090 Setting up libexpat1:amd64 (2.5.0-1+deb12u5) ...
+#7 5.099 Setting up python3.11-minimal (3.11.2-6+deb12u9) ...
+#7 11.92 Selecting previously unselected package python3-minimal.
+#7 11.92 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6424 files and directories currently installed.)
+#7 11.92 Preparing to unpack .../00-python3-minimal_3.11.2-1+b1_amd64.deb ...
+#7 11.93 Unpacking python3-minimal (3.11.2-1+b1) ...
+#7 11.96 Selecting previously unselected package media-types.
+#7 11.96 Preparing to unpack .../01-media-types_10.0.0_all.deb ...
+#7 11.96 Unpacking media-types (10.0.0) ...
+#7 11.99 Selecting previously unselected package libncursesw6:amd64.
+#7 11.99 Preparing to unpack .../02-libncursesw6_6.4-4_amd64.deb ...
+#7 11.99 Unpacking libncursesw6:amd64 (6.4-4) ...
+#7 12.03 Selecting previously unselected package libkrb5support0:amd64.
+#7 12.03 Preparing to unpack .../03-libkrb5support0_1.20.1-2+deb12u5_amd64.deb ...
+#7 12.03 Unpacking libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#7 12.06 Selecting previously unselected package libk5crypto3:amd64.
+#7 12.06 Preparing to unpack .../04-libk5crypto3_1.20.1-2+deb12u5_amd64.deb ...
+#7 12.07 Unpacking libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#7 12.10 Selecting previously unselected package libkeyutils1:amd64.
+#7 12.10 Preparing to unpack .../05-libkeyutils1_1.6.3-2_amd64.deb ...
+#7 12.10 Unpacking libkeyutils1:amd64 (1.6.3-2) ...
+#7 12.13 Selecting previously unselected package libkrb5-3:amd64.
+#7 12.13 Preparing to unpack .../06-libkrb5-3_1.20.1-2+deb12u5_amd64.deb ...
+#7 12.14 Unpacking libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#7 12.18 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#7 12.19 Preparing to unpack .../07-libgssapi-krb5-2_1.20.1-2+deb12u5_amd64.deb ...
+#7 12.19 Unpacking libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#7 12.22 Selecting previously unselected package libtirpc-common.
+#7 12.22 Preparing to unpack .../08-libtirpc-common_1.3.3+ds-1_all.deb ...
+#7 12.23 Unpacking libtirpc-common (1.3.3+ds-1) ...
+#7 12.25 Selecting previously unselected package libtirpc3:amd64.
+#7 12.25 Preparing to unpack .../09-libtirpc3_1.3.3+ds-1_amd64.deb ...
+#7 12.26 Unpacking libtirpc3:amd64 (1.3.3+ds-1) ...
+#7 12.29 Selecting previously unselected package libnsl2:amd64.
+#7 12.29 Preparing to unpack .../10-libnsl2_1.3.0-2_amd64.deb ...
+#7 12.29 Unpacking libnsl2:amd64 (1.3.0-2) ...
+#7 12.32 Selecting previously unselected package readline-common.
+#7 12.32 Preparing to unpack .../11-readline-common_8.2-1.3_all.deb ...
+#7 12.32 Unpacking readline-common (8.2-1.3) ...
+#7 12.36 Selecting previously unselected package libreadline8:amd64.
+#7 12.36 Preparing to unpack .../12-libreadline8_8.2-1.3_amd64.deb ...
+#7 12.36 Unpacking libreadline8:amd64 (8.2-1.3) ...
+#7 12.40 Selecting previously unselected package libsqlite3-0:amd64.
+#7 12.40 Preparing to unpack .../13-libsqlite3-0_3.40.1-2+deb12u2_amd64.deb ...
+#7 12.40 Unpacking libsqlite3-0:amd64 (3.40.1-2+deb12u2) ...
+#7 12.47 Selecting previously unselected package libpython3.11-stdlib:amd64.
+#7 12.47 Preparing to unpack .../14-libpython3.11-stdlib_3.11.2-6+deb12u9_amd64.deb ...
+#7 12.47 Unpacking libpython3.11-stdlib:amd64 (3.11.2-6+deb12u9) ...
+#7 12.63 Selecting previously unselected package python3.11.
+#7 12.63 Preparing to unpack .../15-python3.11_3.11.2-6+deb12u9_amd64.deb ...
+#7 12.63 Unpacking python3.11 (3.11.2-6+deb12u9) ...
+#7 12.66 Selecting previously unselected package libpython3-stdlib:amd64.
+#7 12.66 Preparing to unpack .../16-libpython3-stdlib_3.11.2-1+b1_amd64.deb ...
+#7 12.67 Unpacking libpython3-stdlib:amd64 (3.11.2-1+b1) ...
+#7 12.70 Setting up python3-minimal (3.11.2-1+b1) ...
+#7 12.84 Selecting previously unselected package python3.
+#7 12.84 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6932 files and directories currently installed.)
+#7 12.84 Preparing to unpack .../python3_3.11.2-1+b1_amd64.deb ...
+#7 12.85 Unpacking python3 (3.11.2-1+b1) ...
+#7 12.88 Selecting previously unselected package openssl.
+#7 12.88 Preparing to unpack .../openssl_3.0.22-1~deb12u2_amd64.deb ...
+#7 12.88 Unpacking openssl (3.0.22-1~deb12u2) ...
+#7 12.99 Selecting previously unselected package ca-certificates.
+#7 12.99 Preparing to unpack .../ca-certificates_20250419~deb12u2_all.deb ...
+#7 12.99 Unpacking ca-certificates (20250419~deb12u2) ...
+#7 13.06 Setting up media-types (10.0.0) ...
+#7 13.07 Setting up libkeyutils1:amd64 (1.6.3-2) ...
+#7 13.08 Setting up libtirpc-common (1.3.3+ds-1) ...
+#7 13.09 Setting up libsqlite3-0:amd64 (3.40.1-2+deb12u2) ...
+#7 13.10 Setting up libkrb5support0:amd64 (1.20.1-2+deb12u5) ...
+#7 13.11 Setting up libncursesw6:amd64 (6.4-4) ...
+#7 13.11 Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
+#7 13.12 Setting up libkrb5-3:amd64 (1.20.1-2+deb12u5) ...
+#7 13.13 Setting up openssl (3.0.22-1~deb12u2) ...
+#7 13.14 Setting up readline-common (8.2-1.3) ...
+#7 13.15 Setting up libreadline8:amd64 (8.2-1.3) ...
+#7 13.16 Setting up ca-certificates (20250419~deb12u2) ...
+#7 13.23 debconf: unable to initialize frontend: Dialog
+#7 13.23 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#7 13.23 debconf: falling back to frontend: Readline
+#7 13.23 debconf: unable to initialize frontend: Readline
+#7 13.23 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/x86_64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#7 13.23 debconf: falling back to frontend: Teletype
+#7 13.70 Updating certificates in /etc/ssl/certs...
+#7 14.36 148 added, 0 removed; done.
+#7 14.41 Setting up libgssapi-krb5-2:amd64 (1.20.1-2+deb12u5) ...
+#7 14.42 Setting up libtirpc3:amd64 (1.3.3+ds-1) ...
+#7 14.43 Setting up libnsl2:amd64 (1.3.0-2) ...
+#7 14.43 Setting up libpython3.11-stdlib:amd64 (3.11.2-6+deb12u9) ...
+#7 14.44 Setting up libpython3-stdlib:amd64 (3.11.2-1+b1) ...
+#7 14.45 Setting up python3.11 (3.11.2-6+deb12u9) ...
+#7 15.05 Setting up python3 (3.11.2-1+b1) ...
+#7 15.06 running python rtupdate hooks for python3.11...
+#7 15.06 running python post-rtupdate hooks for python3.11...
+#7 15.14 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#7 15.15 Processing triggers for ca-certificates (20250419~deb12u2) ...
+#7 15.16 Updating certificates in /etc/ssl/certs...
+#7 15.68 0 added, 0 removed; done.
+#7 15.68 Running hooks in /etc/ca-certificates/update.d...
+#7 15.68 done.
+#7 DONE 16.3s
+
+#8 [ 3/16] WORKDIR /opt/rokbot
+#8 DONE 0.1s
+
+#9 [ 4/16] COPY server/package*.json server/
+#9 DONE 0.0s
+
+#10 [ 5/16] RUN npm ci --prefix server --omit=dev --ignore-scripts --no-audit --no-fund
+#10 3.079 
+#10 3.079 added 132 packages in 2s
+#10 3.080 npm notice
+#10 3.080 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#10 3.080 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 3.080 npm notice To update run: npm install -g npm@12.2.3
+#10 3.080 npm notice
+#10 DONE 4.4s
+
+#11 [ 6/16] COPY runtime/ runtime/
+#11 DONE 0.2s
+
+#12 [ 7/16] COPY server/ server/
+#12 DONE 0.1s
+
+#13 [ 8/16] COPY tools/ tools/
+#13 DONE 0.0s
+
+#14 [ 9/16] COPY clients/shared/ clients/shared/
+#14 DONE 0.0s
+
+#15 [10/16] COPY deploy/ deploy/
+#15 DONE 0.0s
+
+#16 [11/16] COPY release/ release/
+#16 DONE 0.0s
+
+#17 [12/16] COPY recipes/ recipes/
+#17 DONE 0.1s
+
+#18 [13/16] COPY network/ network/
+#18 DONE 0.0s
+
+#19 [14/16] COPY bin/ bin/
+#19 DONE 0.7s
+
+#20 [15/16] RUN case "$(dpkg --print-architecture)" in arm64) mv bin/linux-arm64/rokbot-tailcat bin/rokbot-tailcat ;; amd64) ;; *) exit 1 ;; esac     && rm -r bin/linux-arm64 && chmod 755 bin/rokbot-tailcat
+#20 DONE 0.6s
+
+#21 [16/16] COPY THIRD_PARTY/ THIRD_PARTY/
+#21 DONE 0.1s
+
+#22 exporting to image
+#22 exporting layers
+#22 exporting layers 4.1s done
+#22 exporting manifest sha256:c8438e1fcab40b8a8d488323f9d5c073e2485a65c138b6a4fd7fae283e61ee41 0.0s done
+#22 exporting config sha256:58e1c8d7fe2859b204cae8639cde05a6edd8033c4f2b230834997c6cca1e640c 0.0s done
+#22 exporting attestation manifest sha256:a57d9885d0e42f9fc06c3f37eb008557d404d037073a1b719fe3493c65472528 0.0s done
+#22 exporting manifest list sha256:2ab310fde7aa7a82d69294ceab1ffd59bb53ef759507218368cd41878948beeb done
+#22 naming to docker.io/library/rokbot-patch-base:local done
+#22 unpacking to docker.io/library/rokbot-patch-base:local
+#22 unpacking to docker.io/library/rokbot-patch-base:local 2.2s done
+#22 DONE 6.5s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.host
+#1 transferring dockerfile: 2.52kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/rokbot-box-input:7891cb0
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/rokbot-patch-base:local
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [stage-1 1/7] FROM docker.io/library/rokbot-box-input:7891cb0@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+#6 resolve docker.io/library/rokbot-box-input:7891cb0@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793 0.0s done
+#6 ...
+
+#5 [internal] load build context
+#5 transferring context: 52.89MB 0.3s done
+#5 DONE 0.3s
+
+#7 [patch 1/3] FROM docker.io/library/rokbot-patch-base:local@sha256:2ab310fde7aa7a82d69294ceab1ffd59bb53ef759507218368cd41878948beeb
+#7 resolve docker.io/library/rokbot-patch-base:local@sha256:2ab310fde7aa7a82d69294ceab1ffd59bb53ef759507218368cd41878948beeb 0.0s done
+#7 DONE 0.5s
+
+#8 [patch 2/3] COPY inputs/host.tgz /inputs/host.tgz
+#8 DONE 5.1s
+
+#6 [stage-1 1/7] FROM docker.io/library/rokbot-box-input:7891cb0@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+#6 ...
+
+#9 [patch 3/3] RUN python3 release/patch-host.py --archive /inputs/host.tgz --output /generated
+#9 ...
+
+#6 [stage-1 1/7] FROM docker.io/library/rokbot-box-input:7891cb0@sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793
+#6 DONE 7.1s
+
+#10 [stage-1 2/7] RUN if [ "0" = "1" ]; then       apt-get update &&       if apt-cache show docker-cli >/dev/null 2>&1; then         apt-get install -y --no-install-recommends docker-cli;       else         apt-get install -y --no-install-recommends docker.io;       fi &&       rm -rf /var/lib/apt/lists/* &&       docker --version;     fi
+#10 DONE 4.3s
+
+#9 [patch 3/3] RUN python3 release/patch-host.py --archive /inputs/host.tgz --output /generated
+#9 ...
+
+#11 [stage-1 3/7] WORKDIR /opt/rokbot
+#11 ...
+
+#9 [patch 3/3] RUN python3 release/patch-host.py --archive /inputs/host.tgz --output /generated
+#9 6.080 {"schema": "rokbot-host-patch/v1", "archiveSha256": "c7a582dadd457da76deba63e39fe8f63529cb28faa6cbdc241ed2733f6fae78a", "files": 267, "inputSeconds": 0.045, "patchSeconds": 5.65, "originalPreserved": true}
+#9 DONE 7.8s
+
+#11 [stage-1 3/7] WORKDIR /opt/rokbot
+#11 DONE 1.9s
+
+#12 [stage-1 4/7] COPY --from=patch /opt/rokbot /opt/rokbot
+#12 DONE 2.3s
+
+#13 [stage-1 5/7] COPY web/ web-bundle/
+#13 DONE 0.1s
+
+#14 [stage-1 6/7] COPY --from=patch /generated/original artifacts/host-7891cb0/sand-host/
+#14 DONE 3.7s
+
+#15 [stage-1 7/7] COPY --from=patch /generated/seed seed/
+#15 DONE 2.9s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 8.6s done
+#16 exporting manifest sha256:7a4411f5909a4a6484e96346f462a8282d5beefcef936ada2085abf0987e7197 0.0s done
+#16 exporting config sha256:0f79195f90d5cc17def7ef2dd086bc5a7a3223632b3832ae49fb3518c13e4e95 0.0s done
+#16 exporting attestation manifest sha256:4fe03843194f3ee4465c2a73f2f36fd05e5d551846dab7bcadeee5db9e30e8f3 0.0s done
+#16 exporting manifest list sha256:2f5f9a8f8b28ae3a6dcdbfb2110305e496521a75ce9ca18250d90381a22c5ade 0.0s done
+#16 naming to docker.io/library/rokbot-upgrade:5b7969441619438eb2bf3b3f8b0c2556 done
+#16 unpacking to docker.io/library/rokbot-upgrade:5b7969441619438eb2bf3b3f8b0c2556
+#16 unpacking to docker.io/library/rokbot-upgrade:5b7969441619438eb2bf3b3f8b0c2556 2.7s done
+#16 DONE 11.5s
+{"image": "rokbot-upgrade:5b7969441619438eb2bf3b3f8b0c2556", "platform": "linux/amd64", "boxImage": "rokbot-box-input:7891cb0", "inputSeconds": 219.709, "baseBuildSeconds": 39.362, "finalBuildSeconds": 35.982, "originalImageId": "sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793", "webBundleSha256": null, "withDockerCli": false, "distribution": "local-only"}
+{"rootCreated": true, "created": ["agents", "user-memory", "workflows", "plugins", "managed-skills"]}
+ Network rokbot_default  Creating
+ Network rokbot_default  Created
+ Volume rokbot_box-workspace  Creating
+ Volume rokbot_box-workspace  Created
+ Volume rokbot_box-home  Creating
+ Volume rokbot_box-home  Created
+ Container rokbot-box-1  Creating
+ Container rokbot-box-1  Created
+ Container rokbot-host-1  Creating
+ Container rokbot-host-1  Created
+ Container rokbot-box-1  Starting
+ Container rokbot-box-1  Started
+ Container rokbot-host-1  Starting
+ Container rokbot-host-1  Started
+ Container rokbot-host-1  Waiting
+ Container rokbot-box-1  Waiting
+ Container rokbot-box-1  Healthy
+ Container rokbot-host-1  Healthy
+Web client: http://127.0.0.1:18081/web/ (its own port and address; old /web/ links on the main address redirect there).
+NAME            IMAGE                                                                     COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+rokbot-box-1    sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793   "/usr/local/bin/star…"   box       7 seconds ago   Up 6 seconds             1337-1340/tcp, 6080-6081/tcp, 8790/tcp
+rokbot-host-1   sha256:2f5f9a8f8b28ae3a6dcdbfb2110305e496521a75ce9ca18250d90381a22c5ade   "/exec-daemon/node /…"   host      7 seconds ago   Up 6 seconds (healthy)   1337-1340/tcp, 6080-6081/tcp, 8790/tcp, 127.0.0.1:18080->8000/tcp, 127.0.0.1:18081->8001/tcp
+NAME            IMAGE                                                                     COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+rokbot-box-1    sha256:6019a43f534e19032b9ad813aae33498fc29ecb11b78b64fe31c4ae82d35c793   "/usr/local/bin/star…"   box       8 seconds ago   Up 7 seconds             1337-1340/tcp, 6080-6081/tcp, 8790/tcp
+rokbot-host-1   sha256:2f5f9a8f8b28ae3a6dcdbfb2110305e496521a75ce9ca18250d90381a22c5ade   "/exec-daemon/node /…"   host      8 seconds ago   Up 7 seconds (healthy)   1337-1340/tcp, 6080-6081/tcp, 8790/tcp, 127.0.0.1:18080->8000/tcp, 127.0.0.1:18081->8001/tcp
+CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS                   PORTS                                                                                          NAMES
+3f36db973811   2f5f9a8f8b28   "/exec-daemon/node /…"   8 seconds ago   Up 7 seconds (healthy)   1337-1340/tcp, 6080-6081/tcp, 8790/tcp, 127.0.0.1:18080->8000/tcp, 127.0.0.1:18081->8001/tcp   rokbot-host-1
+7c31257af326   6019a43f534e   "/usr/local/bin/star…"   8 seconds ago   Up 7 seconds             1337-1340/tcp, 6080-6081/tcp, 8790/tcp                                                         rokbot-box-1
+CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O       PIDS
+3f36db973811   rokbot-host-1   0.07%     122.9MiB / 15.62GiB   0.77%     1.09kB / 126B   135MB / 124MB   12
+7c31257af326   rokbot-box-1    4.78%     26.31MiB / 6GiB       0.43%     1.29kB / 126B   335MB / 158MB   3
+[2026-12-10T23:52:04+00:00] stage2 done
+[2026-12-10T23:52:04+00:00] stage3 setup-key
+[2026-12-10T23:52:04+00:00] entry driver
+2026-12-10T23:52:05.198Z session 200 {"initialized":false,"authenticated":false,"publicUrl":"http://127.0.0.1:18080","webLoginUrl":"http://127.0.0.1:18081/web/login","webClientAvailable":false,"user":null}
+2026-12-10T23:52:05.525Z setup 200 {"ok":true}
+2026-12-10T23:52:05.564Z model save 200 {"version":1,"providers":[{"id":"default","name":"默认服务","apiFormat":"openai","baseUrl":"https://generativelanguage.googleapis.com/v1beta/openai","hasApiKey":true}],"profiles":[{"id":"default","name":"默认模型","providerId":"default","model":"gemini-3.5-flash-lite","efforts":[],"effortsMode":"manual","co
+2026-12-10T23:52:06.854Z model test 200 {"ok":true,"profileId":"default","model":"gemini-3.5-flash-lite","reply":"OK.","latencyMs":1281,"message":"模型接口已完成真实请求"}
+2026-12-10T23:52:11.321Z pair 201
+2026-12-10T23:52:11.347Z createAgent 500 {"error":"服务处理失败，请检查服务日志"}
+ENTRY-DRIVER-ERROR no agent id
+[2026-12-10T23:52:11+00:00] FAIL: entry driver
+[2026-12-10T23:52:11+00:00] collecting (exit=1)
