@@ -1,0 +1,26 @@
+{
+  "name": "rokbot-pilot",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "moby": true
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb",
+    "storage": "32gb"
+  },
+  "forwardPorts": [18080, 18081],
+  "portsAttributes": {
+    "18080": { "label": "RokBot Host admin", "onAutoForward": "notify" },
+    "18081": { "label": "RokBot Web client", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "bash pilot.sh stage0",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-azuretools.vscode-docker"]
+    }
+  }
+}
