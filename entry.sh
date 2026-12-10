@@ -53,5 +53,8 @@ note "stage4 web bundle"
 bash pilot.sh stage4 || note "stage4 nonzero (inspect)"
 curl -s -o /dev/null -w 'web http %{http_code}\n' http://127.0.0.1:18081/web/login | tee -a "$RESULT"
 
+note "ports public (from inside codespace)"
+gh codespace ports visibility 18080:public 18081:public > results/ports.txt 2>&1; echo "ports-exit=$?" >> results/ports.txt
+cat results/ports.txt | tee -a "$RESULT"
 note "ENTRY-READY"
 finish 0
