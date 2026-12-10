@@ -47,7 +47,7 @@ fi
 chmod 600 /tmp/setup-key.txt 2>/dev/null || true
 
 note "entry driver"
-node entry-drive.mjs /tmp/setup-key.txt /tmp/admin-pw.txt /tmp/gemini-key.txt || fail "entry driver"
+node entry-drive.mjs /tmp/setup-key.txt /tmp/admin-pw.txt /tmp/gemini-key.txt || { note "driver failed, still installing web bundle"; bash pilot.sh stage4 || true; fail "entry driver"; }
 
 note "stage4 web bundle"
 bash pilot.sh stage4 || note "stage4 nonzero (inspect)"

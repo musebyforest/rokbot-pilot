@@ -83,10 +83,14 @@ async function main() {
   const existing = Array.isArray(agents) ? agents.find((a) => a.name === '缪斯备用') : null;
   if (existing) { agentId = existing.id; log('reuse agent', agentId); }
   else {
-    const created = await rpc(token, 'createAgent', { name: '缪斯备用', description: 'forest 的手机备用 Agent，由 Muse 部署在自有主机上。' });
-    log('createAgent', created.status, created.text.slice(0, 300));
-    agentId = created.json?.agent?.id ?? created.json?.id;
-    if (!agentId) throw new Error('no agent id');
+    // createAgent 500s during Box cold start (pilot-proven); retry until Box is warm
+    for (let i = 1; i <= 16 && !agentId; i++) {
+      const created = await rpc(token, 'createAgent', { name: '缪斯备用', description: 'forest 的手机备用 Agent，由 Muse 部署在自有主机上。' });
+      log(`createAgent try${i}`, created.status, created.text.slice(0, 200));
+      agentId = created.json?.agent?.id ?? created.json?.id;
+      if (!agentId) await sleep(15000);
+    }
+    if (!agentId) throw new Error('no agent id after retries');
   }
   writeFileSync('entry-agent-id.txt', agentId);
   await rpc(token, 'openAgent', { id: agentId });
