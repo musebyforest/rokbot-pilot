@@ -5,6 +5,9 @@
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
       "version": "latest",
       "moby": true
+    },
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
     }
   },
   "hostRequirements": {
@@ -12,15 +15,26 @@
     "memory": "16gb",
     "storage": "32gb"
   },
-  "forwardPorts": [18080, 18081],
+  "forwardPorts": [
+    18080,
+    18081
+  ],
   "portsAttributes": {
-    "18080": { "label": "RokBot Host admin", "onAutoForward": "notify" },
-    "18081": { "label": "RokBot Web client", "onAutoForward": "notify" }
+    "18080": {
+      "label": "RokBot Host admin",
+      "onAutoForward": "notify"
+    },
+    "18081": {
+      "label": "RokBot Web client",
+      "onAutoForward": "notify"
+    }
   },
   "postCreateCommand": "bash pilot.sh stage0",
   "customizations": {
     "vscode": {
-      "extensions": ["ms-azuretools.vscode-docker"]
+      "extensions": [
+        "ms-azuretools.vscode-docker"
+      ]
     }
   }
 }
