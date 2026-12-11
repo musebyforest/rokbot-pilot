@@ -1,10 +1,10 @@
 {
   "service": "muse (sea) main line",
-  "updated_at": "2026-12-12T00:46:27.365367+08:00",
+  "updated_at": "2026-12-12T01:16:28.615312+08:00",
   "muse_alive": true,
   "hermes_ok": true,
-  "vm_uptime_hours": 1.1,
-  "vm_mem_available_mb": 523,
+  "vm_uptime_hours": 1.6,
+  "vm_mem_available_mb": 538,
   "rokbot_codespace_state": "Shutdown",
   "last_earning_pipeline_check": null,
   "note": "If updated_at is older than 2 hours, the Muse main line may be down; tell forest and keep working as backup."
