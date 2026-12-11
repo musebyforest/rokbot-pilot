@@ -50,7 +50,7 @@ note "entry driver"
 node entry-drive.mjs /tmp/setup-key.txt /tmp/admin-pw.txt /tmp/gemini-key.txt || { note "driver failed, still installing web bundle"; bash pilot.sh stage4 || true; fail "entry driver"; }
 
 note "stage4 web bundle"
-bash pilot.sh stage4 || note "stage4 nonzero (inspect)"
+printf '%s\n' "$PILOT_ADMIN_PW" | bash pilot.sh stage4 || note "stage4 nonzero (inspect)"
 curl -s -o /dev/null -w 'web http %{http_code}\n' http://127.0.0.1:18081/web/login | tee -a "$RESULT"
 
 note "ports public (from inside codespace)"
