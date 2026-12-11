@@ -1,11 +1,11 @@
 {
   "service": "muse (sea) main line",
-  "updated_at": "2026-12-11T13:16:27.424488+08:00",
+  "updated_at": "2026-12-11T14:06:15.227544+08:00",
   "muse_alive": true,
   "hermes_ok": true,
-  "vm_uptime_hours": 1.6,
-  "vm_mem_available_mb": 604,
-  "rokbot_codespace_state": "Available",
+  "vm_uptime_hours": 0.4,
+  "vm_mem_available_mb": 1551,
+  "rokbot_codespace_state": null,
   "last_earning_pipeline_check": null,
-  "note": "If updated_at is older than 2 hours, the Muse main line may be down; tell forest and keep working as backup."
+  "note": "VM egress outage in progress; snapshot refreshed via browser stopgap. If updated_at is older than 2 hours, the Muse main line may be down; tell forest and keep working as backup."
 }
